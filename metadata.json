@@ -1,0 +1,5 @@
+{
+  "name": "BioLens Engine",
+  "description": "AI-powered universal biology expert for identifying and analyzing biological specimens from images.",
+  "requestFramePermissions": ["camera"]
+}

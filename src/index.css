@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Courier New', Courier, monospace;
+  --font-sans: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --color-bg: #E4E3E0;
+  --color-ink: #141414;
+  --color-line: #141414;
+}
+
+:root {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+}
+
+.data-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 0.75rem;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.1);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.data-row:hover {
+  background: var(--color-ink);
+  color: var(--color-bg);
+}
+
+.col-header {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 11px;
+  opacity: 0.6;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.data-value {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  letter-spacing: -0.02em;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body p {
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body strong {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
